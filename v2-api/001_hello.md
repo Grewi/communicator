@@ -16,13 +16,6 @@
 6. text - Короткое сообщение порядка 256 символов без поддержки форматирования. 
 
 ```
-POST / HTTP/1.1
-Host: com.example.com
-Accept: application/json
-Content-Type: application/json; charset=utf-8
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-1-1"
@@ -33,19 +26,13 @@ Connection: close
 }
 ```
 
-### **1-1-2** Не авторизованный запрос 
+### **1-1-2**  авторизованный запрос 
 
 >Пример авторизованного запроса
 Присутствует заголовок alias 
 тело запроса шифруется
 
 ```
-POST / HTTP/1.1
-Host: com.example.com
-alias: 123456789
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-1-2"
@@ -65,13 +52,6 @@ Connection: close
 4. data - Поля стандартного ответа 
 
 ```
-POST / HTTP/1.1
-Host: com2.example.com
-Accept: application/json
-Content-Type: application/json; charset=utf-8
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-2-1"
@@ -126,12 +106,6 @@ Connection: close
 4. data - Поля стандартного ответа 
 
 ```
-POST / HTTP/1.1
-Host: com2.example.com
-alias: 6543210
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-2-2"
@@ -180,12 +154,6 @@ Connection: close
 продолжительный срок жизни, по этому отдаются запросы за последние несколько минут.
 
 ```
-POST / HTTP/1.1
-Host: com.example.com
-alias: 123456789
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-3-1"
@@ -198,12 +166,6 @@ Connection: close
 Оба сервера могут могут сохранять и в дальнейшем ориентироваться на имя хоста.
 
 ```
-POST / HTTP/1.1
-Host: com.example.com
-alias: 123456789
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-3-2"
@@ -228,12 +190,6 @@ Connection: close
 ### 1 Пример запроса от клиента к серверу 
 
 ```
-POST / HTTP/1.1
-Host: com.example.com
-alias: 123456789
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-4-1"
@@ -246,16 +202,9 @@ Connection: close
 ### 2 Ответ сервера клиенту 
 
 ```
-POST / HTTP/1.1
-Host: com.example.com
-alias: 123456789
-Content-Length: 136
-Connection: close
-
 {
     "api":"1.0.0",
     "number":"1-4-2"
     "host": "exemle.ru",
     "data": {...}
 ```
-
